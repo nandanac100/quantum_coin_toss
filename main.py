@@ -24,4 +24,6 @@ if st.button("Toss Coin"):
     else:
         st.error("Tails")
         st.snow()
+    
     st.info("Press the button again to toss the coin")
+    st.code(qc.draw())
